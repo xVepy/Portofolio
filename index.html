@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhamad Bachtiar — Software Engineer & Web Developer</title>
+  <meta name="description" content="Fullstack-leaning Website Developer specializing in reliable websites, modern developer tools, and automated bots. Available for freelance projects.">
+  <meta name="theme-color" content="#111111" id="meta-theme-color">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('portfolio-theme');
+        var theme = (stored === 'light' || stored === 'dark')
+          ? stored
+          : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.style.colorScheme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhamadbachtiar.dev/">
+  <meta property="og:title" content="Muhamad Bachtiar — Software Engineer & Web Developer">
+  <meta property="og:description" content="Fullstack-leaning Website Developer specializing in reliable websites, modern developer tools, and automated bots. Available for freelance projects.">
+  <meta property="og:image" content="https://muhamadbachtiar.dev/images/og-image.png">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://muhamadbachtiar.dev/">
+  <meta name="twitter:title" content="Muhamad Bachtiar — Software Engineer & Web Developer">
+  <meta name="twitter:description" content="Fullstack-leaning Website Developer specializing in reliable websites, modern developer tools, and automated bots. Available for freelance projects.">
+  <meta name="twitter:image" content="https://muhamadbachtiar.dev/images/og-image.png">
+  
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhamad Bachtiar",
+    "url": "https://muhamadbachtiar.dev/",
+    "sameAs": [
+      "https://github.com/xVepy",
+      "https://linkedin.com/in/muhamad-bachtiar-1b7450260",
+      "https://instagram.com/tyar_is"
+    ],
+    "jobTitle": "Software Engineer & Web Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PokTan Indonesia"
+    },
+    "knowsAbout": [
+      "TypeScript",
+      "JavaScript",
+      "PHP",
+      "Laravel",
+      "React",
+      "Node.js",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "Git",
+      "REST API",
+      "Discord Bot Development"
+    ],
+    "description": "Fullstack-leaning Website Developer specializing in reliable websites, modern developer tools, and automated bots for companies and communities."
+  }
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20">
+  <link rel="icon" type="image/svg+xml" href="src/favicon.svg">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<!-- Analytics (optional): remove the comment markers around the script tag below and set your domain to enable Plausible.
+  <script defer data-domain="muhamadbachtiar.dev" src="https://plausible.io/js/script.js"></script -->
+  </head>
+
+<body>
+
+<!-- PAGE LOADER -->
+<div class="page-loader" id="page-loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+  <div class="loader-inner">
+    <div class="loader-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect class="loader-rect" x="3" y="3" width="58" height="58" rx="14" stroke="currentColor" stroke-width="2.5" />
+        <text x="32" y="41" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="700" fill="currentColor" text-anchor="middle">TR</text>
+      </svg>
+    </div>
+    <div class="loader-meta">
+      <span class="loader-label">INITIALIZING PORTFOLIO</span>
+      <span class="loader-percent" id="loader-percent">0%</span>
+    </div>
+    <div class="loader-bar-track" aria-hidden="true">
+      <div class="loader-bar-fill" id="loader-bar-fill"></div>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="brand-link" aria-label="Muhamad Bachtiar Home">
+      <div class="logo-box" id="site-logo">
+        <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect class="logo-rect" x="3" y="3" width="58" height="58" rx="14" stroke="currentColor" stroke-width="2.5" />
+          <text class="logo-text" x="32" y="41" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="700" fill="currentColor" text-anchor="middle">TR</text>
+        </svg>
+      </div>
+      <span class="site-name">Muhamad Bachtiar</span>
+    </a>
+
+    <div class="header-actions">
+      
+      <a href="#contact" class="btn btn-primary header-cta">Hire Me</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav id="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-content">
+      <div class="hero-top">
+        <div class="hero-badge">
+          <div class="logo-badge" title="Trixy Brand Mark">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="badge-svg">
+              <rect x="3" y="3" width="58" height="58" rx="14" stroke="currentColor" stroke-width="2" />
+              <text x="32" y="41" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="700" fill="currentColor" text-anchor="middle">TR</text>
+            </svg>
+          </div>
+          <span class="badge-text">Portfolio & Works</span>
+        </div>
+      </div>
+
+      <h1 class="texter" aria-label="Trixy the Talent Killer">
+        <span id="typed-text" aria-hidden="true"></span><span class="cursor" id="cursor" aria-hidden="true">&nbsp;</span>
+      </h1>
+      <p class="role">Fullstack-leaning Website Developer. I spend most of my time building reliable websites, modern developer tools, and automated bots for companies and communities.</p>
+      
+      <a href="#contact" class="status status-link">
+        <span class="dot-wrapper" aria-hidden="true">
+          <span class="dot"></span>
+          <span class="dot-ring"></span>
+        </span>
+        <span>Available for freelance · also building at PokTan Indonesia</span>
+      </a>
+      
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Start a Project</a>
+        <a href="mailto:tiarismuhammadbach@gmail.com?subject=Project%20quote%20request" class="btn btn-secondary">Get a Quote</a>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE LANYARD ID PASS -->
+    <div class="hero-lanyard" id="hero-lanyard" aria-label="Developer ID Lanyard">
+      <div class="lanyard-rig" id="lanyard-rig">
+        <div class="lanyard-strap" id="lanyard-strap" aria-hidden="true">
+          <span class="strap-stitch"></span>
+          <span class="strap-text">TRIXY // DEV</span>
+        </div>
+        <div class="lanyard-pendulum" id="lanyard-pendulum">
+          <div class="lanyard-clasp" aria-hidden="true">
+            <div class="clasp-ring"></div>
+            <div class="clasp-hook"></div>
+          </div>
+
+          <div role="button" tabindex="0" class="lanyard-card" id="lanyard-card" aria-label="Flip developer ID card">
+          <div class="lanyard-card-inner">
+            <!-- FRONT FACE -->
+            <div class="lanyard-face lanyard-front">
+              <div class="card-glare" aria-hidden="true"></div>
+              <div class="card-slot" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="card-tag">DEV PASS // 2026</span>
+                <span class="card-live"><span class="card-live-dot"></span>ACTIVE</span>
+              </div>
+
+              <div class="card-identity">
+                <div class="card-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="3" width="58" height="58" rx="14" stroke="currentColor" stroke-width="2.2" />
+                    <text x="32" y="41" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="700" fill="currentColor" text-anchor="middle">TR</text>
+                  </svg>
+                </div>
+                <div class="card-name-group">
+                  <div class="card-name">Muhamad Bachtiar</div>
+                  <div class="card-handle">@xVepy · Trixy · @tyar_is</div>
+                </div>
+              </div>
+
+              <div class="card-divider"></div>
+
+              <div class="card-specs">
+                <div class="spec-item">
+                  <span class="spec-label">ROLE</span>
+                  <span class="spec-val">Fullstack Web Dev</span>
+                </div>
+                <div class="spec-item">
+                  <span class="spec-label">BASE</span>
+                  <span class="spec-val">Earrings Corp</span>
+                </div>
+                <div class="spec-item">
+                  <span class="spec-label">STACK</span>
+                  <span class="spec-val">TS · PHP · React</span>
+                </div>
+              </div>
+
+              <div class="card-footer-row">
+                <div class="card-barcode" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <span class="card-id-num">ID-TR-025</span>
+              </div>
+            </div>
+
+            <!-- BACK FACE -->
+            <div class="lanyard-face lanyard-back">
+              <div class="card-glare" aria-hidden="true"></div>
+              <div class="card-slot" aria-hidden="true"></div>
+              <div class="card-top-row">
+                <span class="card-tag">ACCESS // VERIFIED</span>
+                <span class="card-tag">025</span>
+              </div>
+              <div class="card-back-center">
+                <div class="card-back-monogram">TR</div>
+                <div class="card-back-quote">"i was built for this."</div>
+              </div>
+              <div class="card-back-meta">
+                <span>github.com/xVepy</span>
+                <span>click to flip</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="lanyard-hint" aria-hidden="true">Muhamad Bachtiar</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 1. SELECTED WORK -->
+<section id="work" class="reveal">
+  <div class="wrap">
+    <div class="section-head">Selected work</div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+      <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-pill" data-filter="discord-bot" aria-pressed="false">Discord Bot</button>
+      <button type="button" class="filter-pill" data-filter="dev-tool" aria-pressed="false">Dev Tool</button>
+      <button type="button" class="filter-pill" data-filter="web-app" aria-pressed="false">Web App</button>
+    </div>
+    <p class="work-empty" id="work-empty" hidden>No projects in this category yet.</p>
+
+<div class="work-showcase">
+      <!-- 01. Vepy Bot Discord -->
+      <article class="work-card" data-category="discord-bot">
+        <div class="work-preview" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-bar">
+              <span class="mock-dots"><i></i><i></i><i></i></span>
+              <span class="mock-tab">vepy-bot.ts</span>
+            </div>
+            <div class="mock-discord">
+              <div class="mock-cmd">/vepy status</div>
+              <div class="mock-embed">
+                <div class="mock-embed-head">
+                  <span class="mock-bot-badge">BOT</span>
+                  <span>Vepy System</span>
+                </div>
+                <div class="mock-embed-row"><span>Uptime</span><span>99.98%</span></div>
+                <div class="mock-embed-row"><span>Modules</span><span>Mod · Music · Roles</span></div>
+                <div class="mock-embed-bar"><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-body">
+          <div class="work-card-top">
+            <span class="work-index">01 // DISCORD BOT</span>
+            <span class="work-year">2026</span>
+          </div>
+          <div class="work-title-wrap">
+            <h3 class="work-title">Vepy Bot Discord</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="work-desc">Multi-purpose Discord bot built for seamless community automation, server moderation, music streaming, and custom role event management with high uptime.</p>
+          <div class="work-tags">
+            <span class="work-tag">TypeScript</span>
+            <span class="work-tag">Node.js</span>
+            <span class="work-tag">Discord.js</span>
+            <span class="work-tag">REST API</span>
+          </div>
+          <div class="work-links">
+            <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Live Demo</a>
+            <a href="https://github.com/xVepy" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          <button type="button" class="btn btn-secondary" data-case-study="case-vepy">Case Study</button>
+            </div>
+        </div>
+      </article>
+
+      <!-- 02. JSONPilot -->
+      <article class="work-card" data-category="dev-tool">
+        <div class="work-preview" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-bar">
+              <span class="mock-dots"><i></i><i></i><i></i></span>
+              <span class="mock-tab">schema.json</span>
+            </div>
+            <div class="mock-code">
+              <div class="mock-line"><span class="ln">01</span><span>{</span></div>
+              <div class="mock-line"><span class="ln">02</span><span>  "pilot": <strong>"valid"</strong>,</span></div>
+              <div class="mock-line"><span class="ln">03</span><span>  "nodes": 42,</span></div>
+              <div class="mock-line"><span class="ln">04</span><span>  "latency": "1.2ms"</span></div>
+              <div class="mock-line"><span class="ln">05</span><span>}</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-body">
+          <div class="work-card-top">
+            <span class="work-index">02 // DEV TOOL</span>
+            <span class="work-year">2025</span>
+          </div>
+          <div class="work-title-wrap">
+            <h3 class="work-title">JSONPilot</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="work-desc">Fast and intuitive developer tool designed for parsing, validating, formatting, and transforming complex JSON structures with instant schema verification.</p>
+          <div class="work-tags">
+            <span class="work-tag">JavaScript</span>
+            <span class="work-tag">Web API</span>
+            <span class="work-tag">Parser</span>
+          </div>
+          <div class="work-links">
+            <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Live Demo</a>
+            <a href="https://github.com/xVepy" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          <button type="button" class="btn btn-secondary" data-case-study="case-jsonpilot">Case Study</button>
+            </div>
+        </div>
+      </article>
+
+      <!-- 03. Personal Dashboard -->
+      <article class="work-card" data-category="web-app">
+        <div class="work-preview" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-bar">
+              <span class="mock-dots"><i></i><i></i><i></i></span>
+              <span class="mock-tab">hub.tsx</span>
+            </div>
+            <div class="mock-dash">
+              <div class="mock-dash-stats">
+                <div class="mock-stat"><span>TASKS</span><strong>14/16</strong></div>
+                <div class="mock-stat"><span>FOCUS</span><strong>92%</strong></div>
+              </div>
+              <div class="mock-chart">
+                <span style="height: 45%"></span>
+                <span style="height: 75%"></span>
+                <span style="height: 55%"></span>
+                <span style="height: 90%"></span>
+                <span style="height: 68%"></span>
+                <span style="height: 100%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-body">
+          <div class="work-card-top">
+            <span class="work-index">03 // WEB APP</span>
+            <span class="work-year">2024</span>
+          </div>
+          <div class="work-title-wrap">
+            <h3 class="work-title">Personal Dashboard</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="work-desc">Centralized productivity and monitoring hub with customizable widgets, real-time analytics, task tracking, and personal workflow management.</p>
+          <div class="work-tags">
+            <span class="work-tag">React</span>
+            <span class="work-tag">Tailwind</span>
+            <span class="work-tag">Local Storage</span>
+          </div>
+          <div class="work-links">
+            <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Live Demo</a>
+            <a href="https://github.com/xVepy" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          <button type="button" class="btn btn-secondary" data-case-study="case-dashboard">Case Study</button>
+            </div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- 4. EXPERIENCE (In Pure English, including Pokktan Store Project) -->
+<section id="experience" class="alt reveal">
+  <div class="wrap">
+    <div class="section-head">Experience</div>
+
+    <div class="log">
+      <!-- Pokktan Store Project Experience -->
+      <div class="log-entry">
+        <div class="log-date">2025 — now</div>
+        <div class="log-role">Web Developer <span>Pokktan.id // Heppyhost.net // @Earrings -</span></div>
+        <div class="log-desc">Spearheaded the development and optimization of the <strong>Pokktan Store</strong> agricultural e-commerce and product catalog platform for PokTan Indonesia. Built high-performance responsive catalog interfaces, streamlined checkout flows, and engineered seamless order processing workflows.</div>
+      </div>
+
+      <div class="log-entry">
+        <div class="log-date">2021 — 2024</div>
+        <div class="log-role">BootCamp <span>@ CodeBase</span></div>
+        <div class="log-desc">Intensive training in database design, backend frameworks, state management, RESTful API integrations, and scalable website architecture.</div>
+      </div>
+
+      <div class="log-entry">
+        <div class="log-date">2019 — 2021</div>
+        <div class="log-role">Early Engineering <span>@ Jakarta // Purwokerto</span></div>
+        <div class="log-desc">Started exploring web development, semantic HTML5, CSS responsive layout systems, and vanilla JavaScript programming.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SERVICES (Trixy's Service: All English, updated + preserved existing) -->
+<section id="services" class="reveal">
+  <div class="wrap">
+    <div class="section-head">Trixy's Service</div>
+
+    <div class="work-list">
+      <!-- Relevant Development Services -->
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">Fullstack Web Development</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">End-to-end custom website development, responsive company profiles, web portals, and e-commerce platforms like Pokktan Store with clean, high-performance code.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">HTML · CSS · JS · PHP · Laravel</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">Discord Bot Development</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">Bespoke Discord bots tailored for automated community moderation, custom commands, server integration, webhooks, and third-party API automation.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">TypeScript · Node.js · Discord API · Automation</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">Custom Tooling & Dashboards</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">Building specialized internal developer tools, data parsers like JSONPilot, and interactive personal dashboards to simplify and accelerate workflows.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">React · Web APIs · JSON Tools</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+
+      <!-- Preserved Existing Services -->
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">PPT Maker</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">I craft engaging presentation decks with animations to make your pitch or report more lively and memorable. Powered by PowerPoint and Canva.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">PowerPoint · Canva</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">Academic Ghostwriter</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">Structured essays, academic research papers, and assignments prepared with rigorous citations and comprehensive multi-source references.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">Word · Google Docs</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+
+      <div class="work-row service-row">
+        <div class="work-main">
+          <div class="work-title-wrap">
+            <h3 class="work-title">Social Media Design</h3>
+            <span class="work-arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="work-desc">Visual social media design, including banners, promotional posters, and feed assets to elevate your brand presence across online channels.</div>
+        </div>
+        <div class="work-meta">
+          <div class="work-stack">Canva · AI</div>
+          <div class="work-year">2026</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <div class="wrap">
+    <div class="section-head">About</div>
+    <div class="about">
+      <p>I like problems that only show up at scale — the ones that work fine in a demo and fall apart at the tenth-thousandth request. Most of my work focuses on crafting robust websites, automated tools, and smooth interactive web experiences.</p>
+      <p>Outside of coding, I enjoy exploring developer productivity workflows, building custom Discord bots, and refining creative presentations and digital assets.</p>
+    </div>
+        <div class="skills-groups">
+      <div class="skills-group">
+        <h3 class="skills-group-title">Frontend</h3>
+        <div class="skills-chips">
+          <span class="skill-chip">HTML5</span>
+          <span class="skill-chip">CSS3</span>
+          <span class="skill-chip">JavaScript</span>
+          <span class="skill-chip">TypeScript</span>
+          <span class="skill-chip">React</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h3 class="skills-group-title">Backend</h3>
+        <div class="skills-chips">
+          <span class="skill-chip">PHP</span>
+          <span class="skill-chip">Laravel</span>
+          <span class="skill-chip">Node.js</span>
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">REST API</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h3 class="skills-group-title">Bots & Tools</h3>
+        <div class="skills-chips">
+          <span class="skill-chip">Discord.js</span>
+          <span class="skill-chip">Discord API</span>
+          <span class="skill-chip">Git</span>
+          <span class="skill-chip">Automation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="reveal">
+  <div class="wrap">
+    <div class="section-head">How We Work Together</div>
+    <div class="process-grid">
+      <div class="process-step">
+        <span class="process-num">01</span>
+        <h3>Discovery</h3>
+        <p>We talk through your goals, audience, and requirements so the project starts on the right track.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-num">02</span>
+        <h3>Proposal</h3>
+        <p>You receive a clear scope, timeline, and quote — no surprises halfway through the project.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-num">03</span>
+        <h3>Development</h3>
+        <p>I build in stages and share progress, so you can review and give feedback early.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-num">04</span>
+        <h3>Launch</h3>
+        <p>Testing, deployment, and handover — your site or bot goes live ready to use.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-num">05</span>
+        <h3>Support</h3>
+        <p>After launch I stay available for fixes, updates, and new features as you grow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (TODO: ganti placeholder dengan kutipan asli dari client setelah mendapat izin) -->
+<section id="testimonials" class="reveal">
+  <div class="wrap">
+    <div class="section-head">Testimonials</div>
+    <div class="testimonial-grid">
+      <figure class="testimonial-card">
+        <blockquote>"This guy is really good at writing my Book Report"</blockquote>
+        <figcaption>
+          <span class="testimonial-avatar" aria-hidden="true">C1</span>
+          <span><strong>Vony</strong><small>Student · SMK Ma'arif 2 Ajibarang</small></span>
+        </figcaption>
+      </figure>
+      <figure class="testimonial-card">
+        <blockquote>"Ty for the book report tho"</blockquote>
+        <figcaption>
+          <span class="testimonial-avatar" aria-hidden="true">C2</span>
+          <span><strong>Sesa</strong><small>Student · SMK Ma'arif 2 Ajibarang</small></span>
+        </figcaption>
+      </figure>
+      <figure class="testimonial-card">
+        <blockquote>"that was worthit"</blockquote>
+        <figcaption>
+          <span class="testimonial-avatar" aria-hidden="true">C3</span>
+          <span><strong>Aiss</strong><small>Student · SMK Ma'arif 2 Ajibarang</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt reveal">
+  <div class="wrap">
+    <div class="section-head">Contact</div>
+    <div class="contact-links">
+      <a href="mailto:tiarismuhammadbach@gmail.com">tiarismuhammadbach@gmail.com</a>
+      <a href="https://github.com/xVepy" target="_blank" rel="noopener">github.com/xVepy</a>
+      <a href="https://linkedin.com/in/muhamad-bachtiar-1b7450260" target="_blank" rel="noopener">linkedin.com/in/muhamad-bachtiar-1b7450260</a>
+      <a href="https://instagram.com/tyar_is" target="_blank" rel="noopener">instagram.com/tyar_is</a>
+    </div>
+        <form class="contact-form" id="contact-form" method="post" action="contact.php" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" autocomplete="name" required maxlength="100" placeholder="Your name">
+        </div>
+        <div class="form-field">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" autocomplete="email" required maxlength="150" placeholder="you@company.com">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="cf-type">Project type</label>
+          <select id="cf-type" name="project_type" required>
+            <option value="" disabled selected>Select a type</option>
+            <option>Company profile / website</option>
+            <option>E-commerce / catalog</option>
+            <option>Discord bot</option>
+            <option>Web app / dashboard</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="cf-budget">Budget range</label>
+          <select id="cf-budget" name="budget">
+            <option value="" disabled selected>Optional</option>
+            <option>Under IDR 5jt</option>
+            <option>IDR 5–15jt</option>
+            <option>IDR 15–50jt</option>
+            <option>IDR 50jt+</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="cf-message">Project details</label>
+        <textarea id="cf-message" name="message" rows="5" required maxlength="3000" placeholder="Tell me about your project, goals, and timeline..."></textarea>
+      </div>
+      <div class="form-honeypot" aria-hidden="true">
+        <label>Company website <input type="text" name="company_website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn btn-primary" id="cf-submit">Send Project Inquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Muhamad Bachtiar</span>
+    <span>built in black, white, grey</span>
+  </div>
+</footer>
+
+<!-- CASE STUDY DIALOGS -->
+<dialog class="case-dialog" id="case-vepy" aria-labelledby="case-vepy-title">
+  <div class="case-dialog-inner">
+    <button type="button" class="case-close" data-close aria-label="Close case study">×</button>
+    <p class="case-kicker">01 // Discord Bot · 2026</p>
+    <h3 id="case-vepy-title">Vepy Bot Discord</h3>
+    <h4>Challenge</h4>
+    <p>Communities need moderation, music, and role management without juggling many separate bots or dealing with frequent downtime.</p>
+    <h4>Solution</h4>
+    <p>Built a multi-purpose Discord bot with modular commands for moderation, music streaming, custom role events, and server automation — designed for high uptime and easy extension.</p>
+    <h4>Stack</h4>
+    <p>TypeScript · Node.js · Discord.js · REST API</p>
+    <h4>Result</h4>
+    <p>One bot covering the core community toolkit, with a status dashboard showing uptime and active modules at a glance.</p>
+    <a href="#contact" class="btn btn-primary case-cta">Want a bot like this? Let's talk</a>
+  </div>
+</dialog>
+
+<dialog class="case-dialog" id="case-jsonpilot" aria-labelledby="case-jsonpilot-title">
+  <div class="case-dialog-inner">
+    <button type="button" class="case-close" data-close aria-label="Close case study">×</button>
+    <p class="case-kicker">02 // Dev Tool · 2025</p>
+    <h3 id="case-jsonpilot-title">JSONPilot</h3>
+    <h4>Challenge</h4>
+    <p>Large or malformed JSON is slow to inspect manually, and schema errors are hard to spot in raw text.</p>
+    <h4>Solution</h4>
+    <p>Created a fast browser-based tool for parsing, validating, formatting, and transforming JSON structures with instant schema verification.</p>
+    <h4>Stack</h4>
+    <p>JavaScript · Web API · Parser</p>
+    <h4>Result</h4>
+    <p>Developers can validate and reshape complex JSON in seconds, directly in the browser, without sending data to a server.</p>
+    <a href="#contact" class="btn btn-primary case-cta">Need a custom dev tool? Let's talk</a>
+  </div>
+</dialog>
+
+<dialog class="case-dialog" id="case-dashboard" aria-labelledby="case-dashboard-title">
+  <div class="case-dialog-inner">
+    <button type="button" class="case-close" data-close aria-label="Close case study">×</button>
+    <p class="case-kicker">03 // Web App · 2024</p>
+    <h3 id="case-dashboard-title">Personal Dashboard</h3>
+    <h4>Challenge</h4>
+    <p>Tasks, focus metrics, and daily workflow data were scattered across tools, making progress hard to see at a glance.</p>
+    <h4>Solution</h4>
+    <p>Built a centralized productivity hub with customizable widgets, real-time analytics, and task tracking that persists locally in the browser.</p>
+    <h4>Stack</h4>
+    <p>React · Tailwind · Local Storage</p>
+    <h4>Result</h4>
+    <p>A single personal command center for tasks and focus, with instant load and no account required.</p>
+    <a href="#contact" class="btn btn-primary case-cta">Want your own dashboard? Let's talk</a>
+  </div>
+</dialog>
+
+<script src="script.js?v=14"></script>
+<script src="notify.js?v=6"></script>
+
+</body>
+</html>
